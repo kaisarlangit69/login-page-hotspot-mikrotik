@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="refresh" content="2; url=$(link-redirect)" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="pragma" content="no-cache" />
+  <meta http-equiv="expires" content="-1" />
+  <title>Akses Diberikan | $(identity)</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    function startClock() {
+      var isPopup = "$(if popup == 'true')true$(endif)";
+      if (isPopup === "true") {
+        try {
+          window.open(
+            '$(link-status)',
+            'hotspot_status',
+            'toolbar=0,location=0,directories=0,status=0,menubars=0,resizable=1,width=340,height=420'
+          );
+        } catch (e) {}
+      }
+
+      var redirectUrl = unescape('$(link-redirect-esc)');
+      if (redirectUrl && redirectUrl.indexOf('$' + '(') === -1) {
+        location.href = redirectUrl;
+      }
+    }
+  </script>
+</head>
+<body onload="startClock()">
+  <main class="card text-center">
+    <div class="status-badge">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Session Verified</span>
+    </div>
+    <h1 class="title">Autentikasi Berhasil</h1>
+    <p class="subtitle">Anda terhubung ke <strong>$(identity)</strong>. Mengalihkan secara otomatis...</p>
+    <a class="btn-submit" href="$(link-redirect)">Lanjutkan</a>
+  </main>
+</body>
+</html>
