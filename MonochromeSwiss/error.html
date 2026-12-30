@@ -6,22 +6,20 @@
   <meta http-equiv="pragma" content="no-cache" />
   <meta http-equiv="expires" content="-1" />
   <title>Hotspot Error | $(identity)</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <main class="card text-center">
-    <div class="status-badge danger">
-      <span class="status-dot" aria-hidden="true"></span>
-      <span>System Error</span>
-    </div>
-
-    <h1 class="title">Terjadi Kesalahan</h1>
-    <div class="alert" style="margin-top: 1rem; text-align: left;">
-      <span>$(error)</span>
-    </div>
-
-    <a class="btn-submit" href="$(link-login)">Kembali ke Login</a>
+  <main class="swiss-grid swiss-single">
+    <section class="col-form">
+      <div class="red-square" aria-hidden="true"></div>
+      <p class="state-caption danger">Kesalahan</p>
+      <h1 class="form-heading">Gagal memproses</h1>
+      <div class="alert" role="alert" style="margin-top: 1rem;">
+        <span>$(error)</span>
+      </div>
+      <a class="btn-submit" href="$(link-login)">Kembali ke Login</a>
+    </section>
   </main>
 </body>
 </html>

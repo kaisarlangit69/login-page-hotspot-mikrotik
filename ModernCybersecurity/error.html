@@ -5,23 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="pragma" content="no-cache" />
   <meta http-equiv="expires" content="-1" />
-  <title>Hotspot Error | $(identity)</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <title>Kesalahan Hotspot | $(identity)</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <main class="card text-center">
-    <div class="status-badge danger">
-      <span class="status-dot" aria-hidden="true"></span>
-      <span>System Error</span>
-    </div>
+  <main class="shell shell-narrow">
+    <section class="panel">
+      <header class="panel-header">
+        <p class="state-tag danger">Permintaan gagal</p>
+        <h1 class="panel-title">Terjadi kesalahan</h1>
+      </header>
 
-    <h1 class="title">Terjadi Kesalahan</h1>
-    <div class="alert" style="margin-top: 1rem; text-align: left;">
-      <span>$(error)</span>
-    </div>
+      <div class="alert" role="alert">
+        <span>$(error)</span>
+      </div>
 
-    <a class="btn-submit" href="$(link-login)">Kembali ke Login</a>
+      <a class="btn-submit" href="$(link-login)">Kembali ke Login</a>
+    </section>
   </main>
 </body>
 </html>

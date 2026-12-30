@@ -7,7 +7,7 @@
   <meta http-equiv="pragma" content="no-cache" />
   <meta http-equiv="expires" content="-1" />
   <title>Akses Diberikan | $(identity)</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="stylesheet" href="css/style.css" />
   <script>
     function startClock() {
@@ -30,14 +30,13 @@
   </script>
 </head>
 <body onload="startClock()">
-  <main class="card text-center">
-    <div class="status-badge">
-      <span class="status-dot" aria-hidden="true"></span>
-      <span>Session Verified</span>
-    </div>
-    <h1 class="title">Autentikasi Berhasil</h1>
-    <p class="subtitle">Anda terhubung ke <strong>$(identity)</strong>. Mengalihkan secara otomatis...</p>
-    <a class="btn-submit" href="$(link-redirect)">Lanjutkan</a>
+  <main class="lodge lodge-single">
+    <section class="birch-panel">
+      <p class="state-caption">Akses diterima</p>
+      <h1 class="heading">Selamat datang</h1>
+      <p class="sub">Anda telah terhubung ke $(identity). Mengalihkan secara otomatis...</p>
+      <a class="btn-submit" href="$(link-redirect)">Buka Halaman Tujuan</a>
+    </section>
   </main>
 </body>
 </html>
